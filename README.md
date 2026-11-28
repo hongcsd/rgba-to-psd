@@ -102,11 +102,13 @@ The test suite includes an independent strict binary PSD v1 parser verifying hea
 
 ---
 
-## Related Production Tooling
+## Related Production Tooling & Live Demo
 
+- **[Live Browser .PSD Layer & Alpha Inspector (Hugging Face Space)](https://huggingface.co/spaces/pandawander/psd-layer-and-alpha-inspector)** — 100% client-side, zero-upload viewer to inspect `.PSD` layer bounds/RGBA channels (bundled with `examples/sample-5-layers.psd`) and detect PNG white-halo fringe.
 - **[Seeli Image to PSD](https://seeli.ai/image-to-psd)** — Split flat PNG/JPEG posters into an inpainted background plate + up to 99 transparent RGBA layers with OCR bounding boxes, exported directly as `.PSD` via this encoder.
 - **[Seeli Native RGBA Transparent PNG](https://seeli.ai/transparent-background)** — Generate halo-free transparent PNGs (`colorType: 6`).
-- **[Seeli AI Models & Specs](https://seeli.ai/models)** — Full Seedream 5.5 & Seedance 2.5 Flash/Pro specifications.
+- **[Photopea + Layered .PSD Localization Cheatsheet (Gist)](https://gist.github.com/hongcsd/1b9df3e83434190fa6e47c742feb86f4)** — Free-Photoshop-alternative workflow guide.
+- **[2026 AI Video & Image Models Benchmark Dataset (Zenodo DOI)](https://zenodo.org/records/24627782)** — CC BY 4.0 pricing & layer export comparison data.
 
 ## License
 
