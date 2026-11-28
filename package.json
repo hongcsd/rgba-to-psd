@@ -13,7 +13,7 @@
   "types": "./src/index.d.ts",
   "files": [
     "src/",
-    "examples/",
+    "examples/demo.mjs",
     "LICENSE",
     "README.md"
   ],
@@ -35,7 +35,7 @@
   "homepage": "https://seeli.ai/image-to-psd",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hongcsd/rgba-to-psd.git"
+    "url": "git+https://github.com/hongcsd/rgba-to-psd.git"
   },
   "bugs": {
     "url": "https://github.com/hongcsd/rgba-to-psd/issues"
