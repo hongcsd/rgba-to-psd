@@ -24,9 +24,13 @@ Runs identically in **modern browsers**, **Node.js 18+**, **Deno**, **Bun**, and
 
 ## Quick Start
 
+```bash
+npm install rgba-to-psd
+```
+
 ```js
 import { writeFileSync } from 'node:fs';
-import { buildPsd, trimTransparentBounds } from './src/index.mjs';
+import { buildPsd, trimTransparentBounds } from 'rgba-to-psd';
 
 const width = 400;
 const height = 300;
