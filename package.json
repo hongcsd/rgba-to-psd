@@ -1,0 +1,48 @@
+{
+  "name": "rgba-to-psd",
+  "version": "1.0.0",
+  "description": "Zero-dependency isomorphic JavaScript/TypeScript Adobe Photoshop (.PSD v1) binary packer with PackBits RLE compression for browsers, Node.js, and Cloudflare Workers.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src/",
+    "examples/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "psd",
+    "photoshop",
+    "adobe-psd",
+    "rgba",
+    "packbits",
+    "rle",
+    "image-layers",
+    "cloudflare-workers",
+    "zero-dependency",
+    "photopea"
+  ],
+  "homepage": "https://seeli.ai/image-to-psd",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hongcsd/rgba-to-psd.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hongcsd/rgba-to-psd/issues"
+  },
+  "author": "Seeli Team (https://seeli.ai)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
